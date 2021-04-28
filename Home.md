@@ -1,3 +1,41 @@
-Welcome to the sango1 wiki!
+# Sango - RELEASE
 
-(Under construction)
+# 1.2
+
+## LICENSE
+MIT License
+
+## REQUIREMENTS
+Java 1.8 or higher
+
+## PACKAGE
+[1.2.0_1 tgz](files/sango1.2.0_1.tgz)  
+[1.2.0_1 zip](files/sango1.2.0_1.zip)
+
+## INSTALL
+SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
+下記に初期インストールの方法を示します。更新インストールについては，インストールされた`doc/lang_ja.html`を参照してください。
+
+### Linux/UNIX
+1.リリースファイルを解凍し，`release`ディレクトリに移動する。  
+2.インストール先ディレクトリを指定して`unix-configure.sh -install-to`を実行する。  
+    `$ ./unix-configure.sh -install-to <install_dir>`  
+3.`install.sh`を実行する。  
+    `$ [sudo] ./install.sh`  
+4.必要に応じ，`<install_dir>/bin/sangoc`，`<install_dir>/bin/sango`をPATH上に配置する。  
+
+実行例  
+    `$ tar -xz -f sango1.2.0_1.tgz  or  unzip sango1.2.0_1.zip`  
+    `$ cd release`  
+    `$ ./unix-configure.sh -install-to /opt/sango1.2`  
+    `$ sudo ./install.sh`  
+    `$ sudo ln -s /opt/sango1.2/bin/sangoc /usr/bin/sangoc`  
+    `$ sudo ln -s /opt/sango1.2/bin/sango /usr/bin/sango`  
+
+### Windows
+1.リリースファイルを解凍し，`release`ディレクトリでコマンドプロンプトを起動する。  
+2.インストール先ディレクトリを指定して`win_configure.bat -install-to`を実行する。  
+    `C:\temp\release> .\win_configure.bat -install-to <install_dir>`  
+3.`install.bat`を実行する。  
+    `C:\temp\release> .\install.bat`  
+4.必要に応じ，`<install_dir>\bin\sangoc.bat`，`<install_dir>\bin\sango.bat`をPATH上に配置する。  
