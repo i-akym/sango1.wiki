@@ -1,6 +1,6 @@
 # Sango - RELEASE
 
-# 1.2
+# 1.3
 
 ## LICENSE
 MIT License
@@ -9,8 +9,8 @@ MIT License
 Java 1.8 or higher
 
 ## PACKAGE
-[1.2.0_1 tgz](files/sango1.2.0_1.tgz)  
-[1.2.0_1 zip](files/sango1.2.0_1.zip)
+[1.3.0_1 tgz](files/sango1.3.0_1.tgz)  
+[1.3.0_1 zip](files/sango1.3.0_1.zip)
 
 ## INSTALL
 SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
@@ -25,12 +25,12 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 4.必要に応じ，`<install_dir>/bin/sangoc`，`<install_dir>/bin/sango`をPATH上に配置する。  
 
 実行例  
-    `$ tar -xz -f sango1.2.0_1.tgz  or  unzip sango1.2.0_1.zip`  
+    `$ tar -xz -f sango1.3.0_1.tgz  or  unzip sango1.3.0_1.zip`  
     `$ cd release`  
-    `$ ./unix-configure.sh -install-to /opt/sango1.2`  
+    `$ ./unix-configure.sh -install-to /opt/sango1.3`  
     `$ sudo ./install.sh`  
-    `$ sudo ln -s /opt/sango1.2/bin/sangoc /usr/bin/sangoc`  
-    `$ sudo ln -s /opt/sango1.2/bin/sango /usr/bin/sango`  
+    `$ sudo ln -s /opt/sango1.3/bin/sangoc /usr/bin/sangoc`  
+    `$ sudo ln -s /opt/sango1.3/bin/sango /usr/bin/sango`  
 
 ### Windows
 1.リリースファイルを解凍し，`release`ディレクトリでコマンドプロンプトを起動する。  
@@ -39,3 +39,18 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 3.`install.bat`を実行する。  
     `C:\temp\release> .\install.bat`  
 4.必要に応じ，`<install_dir>\bin\sangoc.bat`，`<install_dir>\bin\sango.bat`をPATH上に配置する。  
+
+# 1.2
+
+## LICENSE
+MIT License
+
+## REQUIREMENTS
+Java 1.8 or higher
+
+## PACKAGE
+[1.2.0_1 tgz](files/sango1.2.0_1.tgz)  
+[1.2.0_1 zip](files/sango1.2.0_1.zip)
+
+## INSTALL
+same as 1.3
