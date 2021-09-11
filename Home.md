@@ -9,8 +9,8 @@ MIT License
 Java 1.8 or higher
 
 ## PACKAGE
-[1.5.0_1 tgz](files/sango1.5.0_1.tgz)  
-[1.5.0_1 zip](files/sango1.5.0_1.zip)
+[1.5.0_2 tgz](files/sango1.5.0_2.tgz)  
+[1.5.0_2 zip](files/sango1.5.0_2.zip)
 
 ## INSTALL
 SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
