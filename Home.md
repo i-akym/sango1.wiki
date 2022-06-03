@@ -1,6 +1,6 @@
 # Sango - RELEASE
 
-# 1.5.2
+# 1.5.3
 
 ## LICENSE
 MIT License
@@ -9,8 +9,8 @@ MIT License
 Java 1.8 or higher
 
 ## PACKAGE
-[1.5.2_1 tgz](files/sango1.5.2_1.tgz)  
-[1.5.2_1 zip](files/sango1.5.2_1.zip)
+[1.5.3_1 tgz](files/sango1.5.3_1.tgz)  
+[1.5.3_1 zip](files/sango1.5.3_1.zip)
 
 ## INSTALL
 SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
@@ -25,7 +25,7 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 4.必要に応じ，`<install_dir>/bin/sangoc`，`<install_dir>/bin/sango`をPATH上に配置する。  
 
 実行例  
-    `$ tar -xz -f sango1.5.2_1.tgz  or  unzip sango1.5.2_1.zip`  
+    `$ tar -xz -f sango1.5.3_1.tgz  or  unzip sango1.3.2_1.zip`  
     `$ cd release`  
     `$ ./unix-configure.sh -install-to /opt/sango1.5`  
     `$ sudo ./install.sh`  
@@ -40,13 +40,16 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
     `C:\temp\release> .\install.bat`  
 4.必要に応じ，`<install_dir>\bin\sangoc.bat`，`<install_dir>\bin\sango.bat`をPATH上に配置する。  
 
+
+# 1.5.2
+
+[1.5.1_2 tgz](files/sango1.5.2_1.tgz)  
+[1.5.1_2 zip](files/sango1.5.2_1.zip)
+
 # 1.5.1
 
 [1.5.1_1 tgz](files/sango1.5.1_1.tgz)  
 [1.5.1_1 zip](files/sango1.5.1_1.zip)
-
-## INSTALL
-same as 1.5.2
 
 # 1.5.0
 
@@ -54,7 +57,7 @@ same as 1.5.2
 [1.5.0_2 zip](files/sango1.5.0_2.zip)
 
 ## INSTALL
-same as 1.5.2
+same as 1.5.3
 
 # 1.4
 
