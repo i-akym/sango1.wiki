@@ -1,6 +1,6 @@
 # Sango - RELEASE
 
-# 1.6.1
+# 1.7
 
 ## LICENSE
 MIT License
@@ -9,8 +9,8 @@ MIT License
 Java 1.8 or higher
 
 ## PACKAGE
-[1.6.1_2 tgz](files/sango1.6.1_2.tgz)  
-[1.6.1_2 zip](files/sango1.6.1_2.zip)
+[1.7.1_1 tgz](files/sango1.7.1_1.tgz)  
+[1.7.1_1 zip](files/sango1.7.1_1.zip)
 
 ## INSTALL
 SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
@@ -25,9 +25,9 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 4.必要に応じ，`<install_dir>/bin/sangoc`，`<install_dir>/bin/sango`をPATH上に配置する。  
 
 実行例  
-    `$ tar -xz -f sango1.6.1_1.tgz  or  unzip sango1.6.1_1.zip`  
+    `$ tar -xz -f sango1.7.1_1.tgz  or  unzip sango1.7.1_1.zip`  
     `$ cd release`  
-    `$ ./unix-configure.sh -install-to /opt/sango1.6`  
+    `$ ./unix-configure.sh -install-to /opt/sango1.7`  
     `$ sudo ./install.sh`  
     `$ sudo ln -s /opt/sango1.6/bin/sangoc /usr/bin/sangoc`  
     `$ sudo ln -s /opt/sango1.6/bin/sango /usr/bin/sango`  
@@ -40,7 +40,7 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
     `C:\temp\release> .\install.bat`  
 4.必要に応じ，`<install_dir>\bin\sangoc.bat`，`<install_dir>\bin\sango.bat`をPATH上に配置する。  
 
-# 1.6
+# 1.6.x
 
 ## LICENSE
 MIT License
@@ -48,12 +48,19 @@ MIT License
 ## REQUIREMENTS
 Java 1.8 or higher
 
-# 1.6.0
+## PACKAGE
+# 1.6.1
+[1.6.1_2 tgz](files/sango1.6.1_2.tgz)  
+[1.6.1_2 zip](files/sango1.6.1_2.zip)
 
+# 1.6.0
 [1.6.0_1 tgz](files/sango1.6.0_1.tgz)  
 [1.6.0_1 zip](files/sango1.6.0_1.zip)
 
-# 1.5
+## INSTALL
+same as 1.7
+
+# 1.5.x
 
 ## LICENSE
 MIT License
@@ -61,28 +68,25 @@ MIT License
 ## REQUIREMENTS
 Java 1.8 or higher
 
+## PACKAGE
 # 1.5.3
-
 [1.5.3_1 tgz](files/sango1.5.3_1.tgz)  
 [1.5.3_1 zip](files/sango1.5.3_1.zip)
 
 # 1.5.2
-
 [1.5.1_2 tgz](files/sango1.5.2_1.tgz)  
 [1.5.1_2 zip](files/sango1.5.2_1.zip)
 
 # 1.5.1
-
 [1.5.1_1 tgz](files/sango1.5.1_1.tgz)  
 [1.5.1_1 zip](files/sango1.5.1_1.zip)
 
 # 1.5.0
-
 [1.5.0_2 tgz](files/sango1.5.0_2.tgz)  
 [1.5.0_2 zip](files/sango1.5.0_2.zip)
 
 ## INSTALL
-same as 1.6
+same as 1.7
 
 # 1.4
 
@@ -97,7 +101,7 @@ Java 1.8 or higher
 [1.4.0_1 zip](files/sango1.4.0_1.zip)
 
 ## INSTALL
-same as 1.6
+same as 1.7
 
 # 1.3
 
@@ -112,7 +116,7 @@ Java 1.8 or higher
 [1.3.0_2 zip](files/sango1.3.0_2.zip)
 
 ## INSTALL
-same as 1.6
+same as 1.7
 
 # 1.2
 
@@ -127,4 +131,4 @@ Java 1.8 or higher
 [1.2.0_1 zip](files/sango1.2.0_1.zip)
 
 ## INSTALL
-same as 1.6
+same as 1.7
