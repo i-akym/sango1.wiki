@@ -25,12 +25,12 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 4.必要に応じ，`<install_dir>/bin/sangoc`，`<install_dir>/bin/sango`をPATH上に配置する。  
 
 実行例  
-    `$ tar -xz -f sango1.9.0_1.tgz  or  unzip sango1.9.0_1.zip`  
+    `$ tar -xz -f sango1.9.1_1.tgz  or  unzip sango1.9.1_1.zip`  
     `$ cd release`  
     `$ ./unix-configure.sh -install-to /opt/sango1.9`  
     `$ sudo ./install.sh`  
-    `$ sudo ln -s /opt/sango1.8/bin/sangoc /usr/bin/sangoc`  
-    `$ sudo ln -s /opt/sango1.8/bin/sango /usr/bin/sango`  
+    `$ sudo ln -s /opt/sango1.9/bin/sangoc /usr/bin/sangoc`  
+    `$ sudo ln -s /opt/sango1.9/bin/sango /usr/bin/sango`  
 
 ### Windows
 1.リリースファイルを解凍し，`release`ディレクトリでコマンドプロンプトを起動する。  
