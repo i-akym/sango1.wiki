@@ -9,8 +9,8 @@ MIT License
 Java 1.8 or higher
 
 ## PACKAGE
-[1.9.0_1 tgz](files/sango1.9.0_1.tgz)  
-[1.9.0_1 zip](files/sango1.9.0_1.zip)
+[1.9.1_1 tgz](files/sango1.9.1_1.tgz)  
+[1.9.1_1 zip](files/sango1.9.1_1.zip)
 
 ## INSTALL
 SangoはJava上で動作します。事前にJava1.8以降をインストールしておいてください。  
@@ -39,6 +39,20 @@ SangoはJava上で動作します。事前にJava1.8以降をインストール�
 3.`install.bat`を実行する。  
     `C:\temp\release> .\install.bat`  
 4.必要に応じ，`<install_dir>\bin\sangoc.bat`，`<install_dir>\bin\sango.bat`をPATH上に配置する。  
+
+# 1.9.x
+
+## LICENSE
+MIT License
+
+## REQUIREMENTS
+Java 1.8 or higher
+
+
+## PACKAGE
+### 1.9.0
+[1.9.0_1 tgz](files/sango1.9.0_1.tgz)  
+[1.9.0_1 zip](files/sango1.9.0_1.zip)
 
 # 1.8.x
 
